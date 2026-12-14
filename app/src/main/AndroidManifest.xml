@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="NutriScan AI"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".LoginActivity" android:exported="false" />
+        <activity android:name=".MainActivity" android:exported="false" />
+        <activity android:name=".GoalSetupActivity" android:exported="false" />
+        <activity android:name=".HomeDashboardActivity" android:exported="false" />
+        <activity android:name=".FoodScanActivity" android:exported="false" />
+        <activity android:name=".NutritionAnalysisActivity" android:exported="false" />
+        <activity android:name=".MealDetailsModalActivity" android:exported="false" />
+        <activity android:name=".MealPlannerSetupActivity" android:exported="false" />
+        <activity android:name=".MealPlanResultActivity" android:exported="false" />
+        <activity android:name=".FoodRecommendationsActivity" android:exported="false" />
+        <activity android:name=".NutritionChatbotActivity" android:exported="false" />
+        <activity android:name=".ProfileAnalyticsActivity" android:exported="false" />
+        <activity android:name=".WeeklyAnalyticsActivity" android:exported="false" />
+        <activity android:name=".WaterTrackerActivity" android:exported="false" />
+        <activity android:name=".MealHistoryActivity" android:exported="false" />
+        <activity android:name=".MacroCalculatorActivity" android:exported="false" />
+        <activity android:name=".FavoriteMealsActivity" android:exported="false" />
+        <activity android:name=".NutritionTipsActivity" android:exported="false" />
+        <activity android:name=".AppSettingsActivity" android:exported="false" />
+        <activity android:name=".WeightTrackerActivity" android:exported="false" />
+        <activity android:name=".QuickCustomMealActivity" android:exported="false" />
+        <activity android:name=".ScanActivity" android:exported="false" />
+
+    </application>
+
+</manifest>

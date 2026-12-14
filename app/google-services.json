@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "416696621040",
+    "project_id": "nutriscanai-ce7ee",
+    "storage_bucket": "nutriscanai-ce7ee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:416696621040:android:e365358ff60b2d6636af35",
+        "android_client_info": {
+          "package_name": "com.example.nutriscanai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRnKpf1bPeWV7zDbagGLxBN8b79Ah5pm8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

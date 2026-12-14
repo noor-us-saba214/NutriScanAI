@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/nav_scan"
+        android:icon="@android:drawable/ic_menu_camera"
+        android:title="Scan Meal" />
+
+    <item
+        android:id="@+id/nav_planner"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="Meal Planner" />
+
+    <item
+        android:id="@+id/nav_picks"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="Smart Picks" />
+
+    <item
+        android:id="@+id/nav_coach"
+        android:icon="@android:drawable/ic_menu_info_details"
+        android:title="AI Coach" />
+
+</menu>
